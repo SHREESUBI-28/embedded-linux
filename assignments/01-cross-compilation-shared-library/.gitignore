@@ -1,0 +1,11 @@
+# Object files
+*.o
+
+# Shared libraries
+*.so
+
+# Executables
+hello
+
+# Build output
+build/
